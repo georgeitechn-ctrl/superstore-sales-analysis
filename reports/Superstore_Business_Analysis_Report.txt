@@ -1,0 +1,58 @@
+
+SAMPLE SUPERSTORE - BUSINESS ANALYSIS REPORT
+=============================================
+
+1. PROJECT OVERVIEW
+This project analyzes the Sample Superstore dataset
+using Python, Pandas, NumPy, and Matplotlib.
+
+2. DATA CLEANING
+Original records: 10,194
+Future-dated records excluded: 227
+Records used for analysis: 9,967
+Missing values: 0
+Duplicate records: 0
+
+3. OVERALL BUSINESS PERFORMANCE
+Total Sales: 2,285,839.08
+Total Profit: 285,814.52
+Total Quantity: 37,814
+Average Discount: 15.57%
+Overall Profit Margin: 12.50%
+
+4. CATEGORY INSIGHTS
+Technology generated the highest sales and profit.
+Office Supplies generated substantially more profit
+than Furniture despite having slightly lower sales.
+
+5. REGIONAL INSIGHTS
+West generated the highest sales and profit.
+East was the second-best performing region.
+Central generated more sales than South but less profit.
+
+6. SUB-CATEGORY INSIGHTS
+Phones generated the highest sales.
+Copiers generated the highest profit.
+Tables, Bookcases, and Supplies generated losses.
+Tables had the largest loss.
+
+7. YEARLY PERFORMANCE
+2025 showed strong sales and profit growth.
+2026 results cover data only through December 13,
+so they should not be compared directly with
+complete previous years.
+
+8. CONCLUSION
+The business achieved an overall profit margin
+of 12.50%.
+
+Technology and the West region were the strongest
+performers. Loss-making sub-categories, particularly
+Tables, need further investigation.
+
+The business should focus on improving profitability,
+reviewing discount strategies, and monitoring
+underperforming product categories.
+
+=============================================
+END OF REPORT
