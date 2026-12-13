@@ -1,75 +1,77 @@
+# 📊 Superstore Sales Analysis
 
-# Sample Superstore Sales Analysis
+## 📌 Project Overview
+This project focuses on Exploratory Data Analysis (EDA) of the Sample Superstore dataset using Python. The objective is to analyze sales performance, profitability, customer behavior, and business trends to generate meaningful business insights.
 
-## Project Overview
-This project analyzes the Sample Superstore dataset using Python
-to identify business trends, sales performance, and profitability.
+## 🎯 Project Objectives
+- Analyze overall sales and profit performance.
+- Identify yearly sales and profit growth.
+- Understand product category and sub-category performance.
+- Analyze regional sales and profitability.
+- Identify business trends and opportunities for improvement.
 
-## Tools and Technologies
+## 🛠️ Tools & Technologies
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+- Seaborn
 - Jupyter Notebook
+- Git & GitHub
 
-## Project Structure
+## 📂 Dataset
+**Dataset:** Sample Superstore
 
+The dataset contains information about:
+- Orders and order dates
+- Sales and profit
+- Product categories and sub-categories
+- Customer segments
+- Regions and geographical information
+- Discounts and shipping details
+
+## 🔍 Analysis Performed
+1. Data loading and inspection
+2. Data cleaning and preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Yearly sales and profit analysis
+5. Year-over-year sales and profit growth calculation
+6. Category and regional performance analysis
+7. Business insights and recommendations
+
+## 📈 Key Insights
+- Analyzed yearly sales and profit trends.
+- Evaluated year-over-year growth in sales and profitability.
+- Identified performance differences across business categories and regions.
+- Explored factors influencing overall business performance.
+
+## 💡 Business Recommendations
+- Focus on high-performing product categories.
+- Monitor products and regions with lower profitability.
+- Review discount strategies to improve profit margins.
+- Use yearly performance trends to support business planning.
+
+## 📁 Project Structure
+```text
 sales_dada_analysis/
 │
 ├── data/
 │   ├── raw/
 │   └── processeed/
 │
-├── notebook/
-│   └── 01_data_understanding.ipynb
+├── notebooks/
 │
-├── reports/
-│   └── Superstore_Business_Analysis_Report.txt
+├── src/
 │
-├── scripts/
-├── visuals/
+├── .gitignore
 └── README.md
+```
 
-## Data Cleaning
-- Original records: 10,194
-- Future-dated records excluded: 227
-- Records analyzed: 9,967
-- Missing values: 0
-- Duplicate records: 0
+## 👨‍💻 Author
+**George**
 
-## Key Business Metrics
+GitHub: [georgeitechn-ctrl](https://github.com/georgeitechn-ctrl)
 
-| Metric | Value |
-|---|---:|
-| Total Sales | 2,285,839.08 |
-| Total Profit | 285,814.52 |
-| Total Quantity | 37,814 |
-| Average Discount | 15.57% |
-| Profit Margin | 12.50% |
+---
 
-## Key Insights
-1. Technology generated the highest sales and profit.
-2. The West region was the strongest-performing region.
-3. Phones generated the highest sub-category sales.
-4. Copiers generated the highest sub-category profit.
-5. Tables, Bookcases, and Supplies generated losses.
-
-## Visualizations
-The visuals folder contains charts covering:
-- Sales and profit by category.
-- Sales and profit by region.
-- Sales and profit by sub-category.
-- Monthly sales and profit trends.
-- Yearly sales and profit.
-- Yearly sales and profit growth.
-
-## Important Data Note
-The analysis excludes 227 records dated after December 13, 2026.
-The 2026 yearly results are partial-year figures.
-
-## Conclusion
-The analysis identifies strong-performing categories and regions
-and highlights opportunities to improve profitability.
-
-This project demonstrates practical data cleaning,
-exploratory data analysis, visualization, and business reporting.
+⭐ If you find this project interesting, feel free to explore the repository!
